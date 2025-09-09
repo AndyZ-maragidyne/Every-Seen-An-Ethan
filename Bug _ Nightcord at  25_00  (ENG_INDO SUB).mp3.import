@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://s5gyp1dtw6g3"
+path="res://.godot/imported/Bug _ Nightcord at  25_00  (ENG_INDO SUB).mp3-be44d24be0c4f33082b406fcd7f90ad2.mp3str"
+
+[deps]
+
+source_file="res://Bug _ Nightcord at  25_00  (ENG_INDO SUB).mp3"
+dest_files=["res://.godot/imported/Bug _ Nightcord at  25_00  (ENG_INDO SUB).mp3-be44d24be0c4f33082b406fcd7f90ad2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

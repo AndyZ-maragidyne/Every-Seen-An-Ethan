@@ -1,0 +1,73 @@
+[gd_scene load_steps=8 format=3 uid="uid://clev34mfgqtyt"]
+
+[ext_resource type="Texture2D" uid="uid://cnwbj1mep1tt7" path="res://offer.png" id="1_7hn5j"]
+[ext_resource type="Texture2D" uid="uid://san1clg0vgtc" path="res://plushiessdf.png" id="2_fxn5u"]
+[ext_resource type="Script" uid="uid://brb2kqgc80t3m" path="res://ethan.gd" id="3_rgacr"]
+[ext_resource type="Script" uid="uid://cea05t3qdbk33" path="res://bug.gd" id="3_ueq6w"]
+[ext_resource type="Script" uid="uid://rg28g08bvgrj" path="res://ethanpopoff.gd" id="4_s02sv"]
+[ext_resource type="Script" uid="uid://2r1o8briu10m" path="res://better_counter.gd" id="5_s02sv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ueq6w"]
+size = Vector2(62, 80)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Offer" type="Sprite2D" parent="."]
+position = Vector2(574.778, 323.5)
+scale = Vector2(0.600926, 0.600926)
+texture = ExtResource("1_7hn5j")
+
+[node name="Plushiessdf" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(933, 397)
+scale = Vector2(0.0393214, 0.0393214)
+texture = ExtResource("2_fxn5u")
+
+[node name="Bug" type="Button" parent="."]
+offset_left = 508.0
+offset_top = 441.0
+offset_right = 596.0
+offset_bottom = 493.0
+flat = true
+script = ExtResource("3_ueq6w")
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(0, -3)
+script = ExtResource("3_rgacr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(933, 397)
+shape = SubResource("RectangleShape2D_ueq6w")
+
+[node name="Ethan" type="Sprite2D" parent="Area2D"]
+position = Vector2(933, 397)
+scale = Vector2(0.0393214, 0.0393214)
+texture = ExtResource("2_fxn5u")
+script = ExtResource("4_s02sv")
+
+[node name="ColoredEthan" type="Sprite2D" parent="Area2D"]
+position = Vector2(933, 397)
+scale = Vector2(0.0393214, 0.0393214)
+texture = ExtResource("2_fxn5u")
+script = ExtResource("4_s02sv")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 880.0
+offset_right = 1152.0
+offset_bottom = 81.0
+script = ExtResource("5_s02sv")
+total = 1
+my_scene = "res://hi ethanb.tscn"
+
+[node name="manimenu" type="Button" parent="."]
+offset_left = 26.0
+offset_top = 533.0
+offset_right = 255.0
+offset_bottom = 619.0
+theme_override_font_sizes/font_size = 35
+text = "Go Back
+(I hate money)"
+
+[connection signal="pressed" from="Bug" to="Bug" method="_on_pressed"]
+[connection signal="input_event" from="Area2D" to="Area2D" method="_on_input_event"]
+[connection signal="pressed" from="manimenu" to="Bug" method="_on_manimenu_pressed"]

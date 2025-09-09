@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=3 uid="uid://8sps3qo3gypr"]
+
+[ext_resource type="Texture2D" uid="uid://san1clg0vgtc" path="res://plushiessdf.png" id="1_7y4hc"]
+[ext_resource type="Script" uid="uid://brb2kqgc80t3m" path="res://ethan.gd" id="2_nty1y"]
+[ext_resource type="Script" uid="uid://rg28g08bvgrj" path="res://ethanpopoff.gd" id="3_vqo3o"]
+[ext_resource type="Script" uid="uid://2r1o8briu10m" path="res://better_counter.gd" id="4_fw13y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s5qqe"]
+size = Vector2(440, 579)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Plushiessdf" type="Sprite2D" parent="."]
+position = Vector2(584, 322)
+scale = Vector2(0.280957, 0.280957)
+texture = ExtResource("1_7y4hc")
+
+[node name="Label3" type="Label" parent="."]
+offset_left = 101.0
+offset_top = 92.0
+offset_right = 382.0
+offset_bottom = 297.0
+theme_override_font_sizes/font_size = 45
+text = "Hi Ethan"
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(0, -3)
+script = ExtResource("2_nty1y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(583, 322.5)
+shape = SubResource("RectangleShape2D_s5qqe")
+
+[node name="Ethan" type="Sprite2D" parent="Area2D"]
+position = Vector2(584, 322)
+scale = Vector2(0.280957, 0.280957)
+texture = ExtResource("1_7y4hc")
+script = ExtResource("3_vqo3o")
+
+[node name="ColoredEthan" type="Sprite2D" parent="Area2D"]
+position = Vector2(584, 322)
+scale = Vector2(0.280957, 0.280957)
+texture = ExtResource("1_7y4hc")
+script = ExtResource("3_vqo3o")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 880.0
+offset_right = 1152.0
+offset_bottom = 81.0
+script = ExtResource("4_fw13y")
+total = 1
+my_scene = "res://mainMenu.tscn"
+
+[connection signal="input_event" from="Area2D" to="Area2D" method="_on_input_event"]

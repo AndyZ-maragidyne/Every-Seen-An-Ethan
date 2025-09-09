@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://borkdjty8yg6y"]
+
+[ext_resource type="AudioStream" uid="uid://cuy8tqg1dxij7" path="res://RABBIT & STEEL ORIGINAL SOUNDTRACK - Emerald Lakeside (Action) (1).mp3" id="1_2bmh7"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_2bmh7")
+volume_db = -5.0
+autoplay = true

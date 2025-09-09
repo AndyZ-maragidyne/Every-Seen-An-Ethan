@@ -1,0 +1,150 @@
+[gd_scene load_steps=18 format=3 uid="uid://be5v7wkwp0bp"]
+
+[ext_resource type="Script" uid="uid://bjpxt8mat4taf" path="res://counter.gd" id="1_crycw"]
+[ext_resource type="Texture2D" uid="uid://vbqjo1iyr7ko" path="res://Brawl Stars 2 year 1.jpg" id="1_ootpb"]
+[ext_resource type="Script" uid="uid://brb2kqgc80t3m" path="res://ethan.gd" id="2_v8kj3"]
+[ext_resource type="Texture2D" uid="uid://c3omvpkxragf2" path="res://Untitled.png" id="3_crycw"]
+[ext_resource type="Script" uid="uid://rg28g08bvgrj" path="res://ethanpopoff.gd" id="4_v8kj3"]
+[ext_resource type="Texture2D" uid="uid://chd42n08o755o" path="res://Untitled2.png" id="5_v8kj3"]
+[ext_resource type="Texture2D" uid="uid://dh5pym274aomf" path="res://Untitled3.png" id="6_xy4tn"]
+[ext_resource type="Texture2D" uid="uid://bf3r00w5pftqo" path="res://Untitled4.png" id="7_usj0q"]
+[ext_resource type="Texture2D" uid="uid://beubeoa5i0464" path="res://Untitled5.png" id="9_5j5gb"]
+[ext_resource type="Texture2D" uid="uid://d2evs3hkfjetq" path="res://Untitled0.png" id="9_hx44q"]
+[ext_resource type="Texture2D" uid="uid://b72r2banw82ih" path="res://Untitled6.png" id="10_mx85b"]
+[ext_resource type="Texture2D" uid="uid://clrfs4ienv4rs" path="res://Untitled-1.png" id="10_n8vhr"]
+[ext_resource type="Script" uid="uid://dn565d23lrtvx" path="res://button.gd" id="13_n8vhr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n8vhr"]
+size = Vector2(89, 82)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eqrsh"]
+size = Vector2(21, 38)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3l65w"]
+size = Vector2(36, 78)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rjtee"]
+size = Vector2(67, 65)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="BrawlStars2Year1" type="Sprite2D" parent="."]
+position = Vector2(635.5, 324.75)
+scale = Vector2(0.591204, 0.591204)
+texture = ExtResource("1_ootpb")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1040.0
+offset_top = 8.0
+offset_right = 1151.0
+offset_bottom = 53.0
+theme_override_font_sizes/font_size = 32
+text = "okbyey"
+script = ExtResource("1_crycw")
+
+[node name="Area2D2" type="Area2D" parent="."]
+position = Vector2(-478, 16)
+script = ExtResource("2_v8kj3")
+
+[node name="Ethan" type="Sprite2D" parent="Area2D2"]
+visible = false
+position = Vector2(1429.44, 466.119)
+scale = Vector2(0.0613509, 0.0482737)
+texture = ExtResource("6_xy4tn")
+script = ExtResource("4_v8kj3")
+
+[node name="ColoredEthan" type="Sprite2D" parent="Area2D2"]
+position = Vector2(1429.5, 465.5)
+scale = Vector2(0.0614525, 0.0498567)
+texture = ExtResource("7_usj0q")
+script = ExtResource("4_v8kj3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(1427.5, 469)
+shape = SubResource("RectangleShape2D_n8vhr")
+
+[node name="Area2D4" type="Area2D" parent="."]
+position = Vector2(-1912, 64)
+script = ExtResource("2_v8kj3")
+
+[node name="Ethan" type="Sprite2D" parent="Area2D4"]
+position = Vector2(2821.21, -36.1176)
+scale = Vector2(0.0562103, 0.0559699)
+texture = ExtResource("9_hx44q")
+script = ExtResource("4_v8kj3")
+
+[node name="ColoredEthan" type="Sprite2D" parent="Area2D4"]
+position = Vector2(2821.5, -35.8088)
+scale = Vector2(0.0703124, 0.0600663)
+texture = ExtResource("10_n8vhr")
+script = ExtResource("4_v8kj3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4"]
+position = Vector2(2821.5, -35)
+shape = SubResource("RectangleShape2D_eqrsh")
+
+[node name="Area2D3" type="Area2D" parent="."]
+position = Vector2(-956, 32)
+script = ExtResource("2_v8kj3")
+
+[node name="Ethan" type="Sprite2D" parent="Area2D3"]
+position = Vector2(1142.93, 488.101)
+scale = Vector2(0.0241861, 0.0201217)
+texture = ExtResource("9_5j5gb")
+script = ExtResource("4_v8kj3")
+
+[node name="ColoredEthan" type="Sprite2D" parent="Area2D3"]
+position = Vector2(1143.25, 487.5)
+scale = Vector2(0.0216211, 0.0203081)
+texture = ExtResource("10_mx85b")
+script = ExtResource("4_v8kj3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3"]
+position = Vector2(1137, 495)
+shape = SubResource("RectangleShape2D_3l65w")
+
+[node name="Button" type="Button" parent="."]
+visible = false
+offset_left = 508.0
+offset_top = 293.0
+offset_right = 769.0
+offset_bottom = 395.0
+theme_override_font_sizes/font_size = 50
+text = "Next Level"
+script = ExtResource("13_n8vhr")
+
+[node name="Label2" type="Label" parent="."]
+visible = false
+offset_left = 376.0
+offset_top = 237.0
+offset_right = 978.0
+offset_bottom = 350.0
+theme_override_font_sizes/font_size = 45
+text = "Good Job OMG YOUR GOOD"
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(-239, 8)
+script = ExtResource("2_v8kj3")
+
+[node name="Ethan" type="Sprite2D" parent="Area2D"]
+visible = false
+position = Vector2(383, 189)
+scale = Vector2(0.0251323, 0.0223214)
+texture = ExtResource("3_crycw")
+script = ExtResource("4_v8kj3")
+
+[node name="ColoredEthan" type="Sprite2D" parent="Area2D"]
+position = Vector2(383, 189.25)
+scale = Vector2(0.0257937, 0.0224454)
+texture = ExtResource("5_v8kj3")
+script = ExtResource("4_v8kj3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(381.5, 201.5)
+shape = SubResource("RectangleShape2D_rjtee")
+
+[connection signal="input_event" from="Area2D2" to="Area2D2" method="_on_input_event"]
+[connection signal="input_event" from="Area2D4" to="Area2D4" method="_on_input_event"]
+[connection signal="input_event" from="Area2D3" to="Area2D3" method="_on_input_event"]
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="input_event" from="Area2D" to="Area2D" method="_on_input_event"]

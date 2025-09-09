@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cuy8tqg1dxij7"
+path="res://.godot/imported/RABBIT & STEEL ORIGINAL SOUNDTRACK - Emerald Lakeside (Action) (1).mp3-b1e86343cb5829d1bc996d36d5b24027.mp3str"
+
+[deps]
+
+source_file="res://RABBIT & STEEL ORIGINAL SOUNDTRACK - Emerald Lakeside (Action) (1).mp3"
+dest_files=["res://.godot/imported/RABBIT & STEEL ORIGINAL SOUNDTRACK - Emerald Lakeside (Action) (1).mp3-b1e86343cb5829d1bc996d36d5b24027.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

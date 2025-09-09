@@ -1,0 +1,43 @@
+[gd_scene load_steps=4 format=3 uid="uid://dwiu6pk82nxrf"]
+
+[ext_resource type="Script" uid="uid://dgi2oxu52e53n" path="res://main_menu.gd" id="1_wut1r"]
+[ext_resource type="Texture2D" uid="uid://b72v5xgyh5o5o" path="res://Untitled_2.png" id="2_w7d22"]
+[ext_resource type="Texture2D" uid="uid://b7j82k6d0k38q" path="res://ethanasdf.png" id="3_wc2lj"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_wut1r")
+
+[node name="Untitled2" type="Sprite2D" parent="."]
+position = Vector2(576, 324)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_w7d22")
+
+[node name="Ethanasdf" type="Sprite2D" parent="."]
+position = Vector2(115.625, 463.125)
+scale = Vector2(0.250311, 0.250311)
+texture = ExtResource("3_wc2lj")
+
+[node name="Button" type="Button" parent="."]
+offset_left = 974.0
+offset_top = 335.0
+offset_right = 1121.0
+offset_bottom = 403.0
+flat = true
+
+[node name="Button2" type="Button" parent="."]
+offset_left = 825.0
+offset_top = 493.0
+offset_right = 1127.0
+offset_bottom = 563.0
+flat = true
+
+[node name="Button3" type="Button" parent="."]
+offset_left = 904.0
+offset_top = 412.0
+offset_right = 1126.0
+offset_bottom = 480.0
+flat = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
